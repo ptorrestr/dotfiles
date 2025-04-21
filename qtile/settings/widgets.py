@@ -67,9 +67,14 @@ def clock(bg="color2", prev_bg="color3") -> List:
 def systray(bg="color4", prev_bg="color2") -> List:
     return [
         powerline(bg, prev_bg),
-        widget.Systray(padding=10, **base(bg=bg)),
+        #        widget.Systray(padding=10, **base(bg=bg)),
         widget.KeyboardLayout(
             configured_keyboards=["latam", "us"], padding=10, **base(bg=bg)
+        ),
+        widget.Volume(
+            padding = 1,
+            fmt = "v: {}",
+            **base(bg=bg)
         ),
     ]
 

@@ -21,7 +21,7 @@ from .keys import mod, keys
 # nf-dev-github_badge
 
 groups = [
-    Group(i)
+    Group(name=i)
     for i in [
         "   ",
         "   ",
