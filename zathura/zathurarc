@@ -6,3 +6,6 @@ set selection-clipboard clipboard
 map <C-o> feedkeys ":exec zathura-annotate vifm<Return>"
 
 include zathura.theme
+
+set default-bg "#333333"
+set page-v-padding 10
